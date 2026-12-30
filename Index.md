@@ -9,3 +9,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [Single Number](./LeetCode/Easy/Single%20Number) - *Easy*
+
+## Two Pointers
+- [3Sum](./LeetCode/Medium/3Sum) - *Medium*
