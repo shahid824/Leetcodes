@@ -10,6 +10,7 @@ All solved problems organized by pattern/category.
 - [Valid Palindrome](./LeetCode/Easy/Valid%20Palindrome) - *Easy*
 
 ## Arrays & Hashing
+- [4Sum](./LeetCode/Medium/4Sum) - *Medium*
 - [Single Number](./LeetCode/Easy/Single%20Number) - *Easy*
 
 ## Two Pointers
