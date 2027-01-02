@@ -15,3 +15,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [3Sum](./LeetCode/Medium/3Sum) - *Medium*
+
+## Linked List
+- [Remove Nth Node From End of List](./LeetCode/Medium/Remove%20Nth%20Node%20From%20End%20of%20List) - *Medium*
